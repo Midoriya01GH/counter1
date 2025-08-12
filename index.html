@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solat Sujud Counter</title>
+    <link rel="manifest" href="manifest.json">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        video {
+            width: 100%;
+            max-width: 400px;
+            border: 2px solid #333;
+            border-radius: 10px;
+        }
+        #count {
+            font-size: 48px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        #indicator {
+            font-size: 24px;
+            color: green;
+            margin-top: 10px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Solat Sujud Counter</h1>
+    <video id="camera" autoplay playsinline></video>
+    <div>Jumlah Sujud: <span id="count">0</span></div>
+    <div id="indicator"></div>
+    <button id="resetBtn">Reset</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
